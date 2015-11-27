@@ -3,6 +3,8 @@
 Here are listed the C++ object model of the data elements (linked to the database model).
 The GUI objects are described on another wiki page.
 
+Agricool Version 0.5
+
 ## Plot:
 _It represents a cultivable area, where may culture cycles will be done throughout the years_
 * int plotID
@@ -42,6 +44,7 @@ _It represents an intervention made by the farmer during a cycle. It might requi
 * **CultureCycle*** cycle
 * Date operationDate
 * int duration (hour)
+* int employeeWorkHourCost - _additional cost in case the work is done by an employee_
 * Enum operationType (Soil Treatment, Sowing, Plant Treatment, Harvest)
 * List of **Tool** toolUsed
 * List of int toolUseDuration (hours)
@@ -70,3 +73,17 @@ _A harvest represents the product harvested from your culture cycle that will be
 * List of int pricePerQuantityUnit (€)
 * List of String qualityComment - _Might also be predefined, in accordance with harvested products_
 
+## Tool
+_It represents a machine or tractor used to perform an operation. It has a name, a cost per hour (including gas consumption and maintenance cost). Cost might be reworked in next versions_
+* int toolID
+* String toolName
+* int costPerHour(€)
+* String toolType _[optional]_
+
+## Product
+_It represents a seed, chemical, fertilizer, water or any other product than can only be used once. A product has a name, a quantity unit and a price per quantity unit. Type and units might be reworked in next versions_
+* int productID
+* String productName
+* String quantityUnitSymbol 
+* int pricePerQuantityUnit (€)
+* String productType _[optional]_
