@@ -9,7 +9,7 @@ The GUI objects are described on another wiki page.
 * bool isOwned
 * int yearlyRent (€)
 * List of **CultureCycle**
-* **CultureCycle ***currentCycle  
+* ** CultureCycle ** *currentCycle  
 * String openComment
 * soilQuality (bad, average, good)
 * rocksQuantity (none, some, lots)
@@ -23,7 +23,7 @@ The GUI objects are described on another wiki page.
 * bool isComplete
 * List of **Intervention**
 * List of **Event**
-* **Harvest **harvest
+* ** Harvest **harvest
 * int costSum (€)
 * int incomeSum (€)
 * int estimatedCost (€)
