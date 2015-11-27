@@ -33,12 +33,13 @@ _It represents complete culture cycle, from soil preparation to harvest. It incl
 * int costSum (€) - sum from all operations costs and bad events
 * int incomeSum (€) - sum from harvest selling and good events
 * int estimatedCost (€) _[optional] - the estimation is made at start, and we want to see the difference at the end_
-* int estimatedIncome (€) _[optional] - same comment as estimatedCost _
+* int estimatedIncome (€) _[optional]_
 * String openComment
 
 ## Operation:
 _It represents an intervention made by the farmer during a cycle. It might require one or more tools, and/or one or more products_
 * int operationID
+* **CultureCycle*** cycle
 * Date operationDate
 * int duration (hour)
 * Enum operationType (Soil Treatment, Sowing, Plant Treatment, Harvest)
@@ -52,9 +53,20 @@ _It represents an intervention made by the farmer during a cycle. It might requi
 ## Event
 _It represents an unexpected event or an extra cost or income not directly coming from the normal operations or harvest. It includes damages caused by animals, weather or man, any fine, subvention, financial compensation, any plant selling out of the regular harvest selling. An event can have an impact on the cultivated area, and a direct financial cost or income (any estimated cost of future harvest lost MUST NOT BE ADDED as they will be calculated through the harvest selling of the actual cultivated area)_
 * int eventID
+* **CultureCycle*** cycle
 * int financialIncome (€)
 * int financialCost (€)
 * int actualAreaGained (m²)
 * int actualAreaLost (m²)
 * String eventDescription
+
+## Harvest
+_A harvest represents the product harvested from your culture cycle that will be entirely sold. It does not represent the operation that allowed it. The fact of holding some of the harvest to use it as future seeds must be manually done_
+* int harvestID
+* **CultureCycle*** cycle
+* List of String harvestProducts - _Strings might be predefined (Wheat, Corn, Soybean, etc)_
+* List of int harvestQuantities
+* List of String quantityUnitSymbol - _Strings might be predefined_ (kg, ton, m3, etc)_
+* List of int pricePerQuantityUnit (€)
+* List of String qualityComment - _Might also be predefined, in accordance with harvested products_
 
