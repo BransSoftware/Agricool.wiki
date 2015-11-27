@@ -7,8 +7,7 @@ Plot:
 * String name
 * int size (m²)
 * List of CultureCycle
-* CultureCycle *currentCycle
-
+* CultureCycle *currentCycle  
 * soilQuality (bad, average, good)
 * rocksQuantity (none, some, lots)
 * waterDrainage (bad, average, good)
