@@ -11,13 +11,14 @@ The GUI objects are described on another wiki page.
 * List of **CultureCycle**
 * **CultureCycle** *currentCycle  
 * String openComment
-* soilQuality (bad, average, good)
-* rocksQuantity (none, some, lots)
-* waterDrainage (bad, average, good)
-* animalDamageRisks (none, some, lots)
-* climateDamageRisks (none, some, lots)
+* soilQuality (bad, average, good) [optional]
+* waterDrainage (bad, average, good) [optional]
+* rocksQuantity (none, some, lots) [optional]
+* animalDamageRisks (none, some, lots) [optional]
+* climateDamageRisks (none, some, lots) [optional]
 
 ## CultureCycle:
+* **Plot*** cultivatedPlot
 * Date startDate
 * Date endDate
 * bool isComplete
@@ -26,8 +27,9 @@ The GUI objects are described on another wiki page.
 * **Harvest** harvest
 * int costSum (€)
 * int incomeSum (€)
-* int estimatedCost (€)
-* int estimatedIncome (€)
+* int estimatedCost (€) [optional] - the estimation is made at start, and we want to see the difference at the end
+* int estimatedIncome (€) [optional] - same comment as estimatedCost 
+* String openComment
 
 ## Operation:
 * Date operationDate
@@ -38,4 +40,4 @@ The GUI objects are described on another wiki page.
 * List of **Product** productUsed
 * List of int productQuantities (depending on products)
 * int operationCost (€)
-* String comment
+* String openComment
