@@ -17,14 +17,25 @@ The GUI objects are described on another wiki page.
 * animalDamageRisks (none, some, lots)
 * climateDamageRisks (none, some, lots)
 
-## **CultureCycle**
+## CultureCycle:
 * Date startDate
 * Date endDate
 * bool isComplete
-* List of **Intervention**
+* List of **Operation**
 * List of **Event**
 * **Harvest** harvest
 * int costSum (€)
 * int incomeSum (€)
 * int estimatedCost (€)
 * int estimatedIncome (€)
+
+## Operation:
+* Date operationDate
+* int duration (hour)
+* Enum operationType (Soil Treatment, Sowing, Plant Treatment, Harvest)
+* List of **Tool** toolUsed
+* List of int toolUseDuration (hours)
+* List of **Product** productUsed
+* List of int productQuantities (depending on products)
+* int operationCost (€)
+* String comment
