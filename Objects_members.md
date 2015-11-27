@@ -7,9 +7,9 @@ The GUI objects are described on another wiki page.
 * String name
 * int size (m²)
 * bool isOwned
-* int yearlyRent
-* List of CultureCycle
-* CultureCycle *currentCycle  
+* int yearlyRent (€)
+* List of **CultureCycle**
+* **CultureCycle ***currentCycle  
 * String openComment
 * soilQuality (bad, average, good)
 * rocksQuantity (none, some, lots)
@@ -17,9 +17,14 @@ The GUI objects are described on another wiki page.
 * animalDamageRisks (none, some, lots)
 * climateDamageRisks (none, some, lots)
 
-## Culture
-Date startDate
-Date endDate
-bool isComplete
-List of Intervention
-List of 
+## **CultureCycle**
+* Date startDate
+* Date endDate
+* bool isComplete
+* List of **Intervention**
+* List of **Event**
+* **Harvest **harvest
+* int costSum (€)
+* int incomeSum (€)
+* int estimatedCost (€)
+* int estimatedIncome (€)
