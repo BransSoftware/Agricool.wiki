@@ -81,7 +81,7 @@ _It represents a machine or tractor used to perform an operation. It has a name,
 * String toolType _[optional]_
 
 ## Product
-_It represents a seed, chemical, fertilizer, water or any other product than can only be used once. A product has a name, a quantity unit and a price per quantity unit. Type and units might be reworked in next versions_
+_It represents a seed, chemical, fertilizer, water or any other product than can only be used once. A product has a name, a quantity unit and a price per quantity unit. The quantity left in stock is not handled in this version. Type and units as well as quantities available might be reworked in next versions_
 * int productID
 * String productName
 * String quantityUnitSymbol 
