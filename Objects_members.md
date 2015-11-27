@@ -6,6 +6,8 @@ The GUI objects are described on another wiki page.
 Plot:
 * String name
 * int size (m²)
+* bool isOwned
+* int yearlyRent
 * List of CultureCycle
 * CultureCycle *currentCycle  
 * soilQuality (bad, average, good)
