@@ -2,4 +2,4 @@
 
 UML of DB Architecture
 
-![](http://img11.hostingpics.net/thumbs/mini_177754architecturedbuml.png)
+![](http://img11.hostingpics.net/pics/177754architecturedbuml.png)
