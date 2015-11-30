@@ -1,31 +1,15 @@
 [gui]
-
 	recentrepo = C:/Qt/Projects
-
-
 [filter "lfs"]
-
 	clean = git-lfs clean %f
-
 	smudge = git-lfs smudge %f
-
 	required = true
-
-
 [user]
-
 	name = EDecombe
-
 	email = decombe.etienne@gmail.com
-
-
 [alias]
-
 	dt = difftool
-
 	mt = mergetool
-
-
 [diff]
 	tool = bc4
 [difftool]
